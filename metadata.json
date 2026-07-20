@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Mutual Fund Pro",
+  "description": "Pakistan's most advanced Mutual Fund application providing complete Fund performance, NAV, dividends, AMC directory, comparison tools, and AI-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
